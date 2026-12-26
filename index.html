@@ -31,8 +31,10 @@
 [hidden] { display: none !important; }
 html {
   height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
   background: var(--night);
-  touch-action: manipulation;
+  touch-action: none;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -42,6 +44,7 @@ body {
   inset: 0;
   overflow: hidden;
   overscroll-behavior: none;
+  touch-action: none;
   font-family: var(--font);
   color: #fff;
   background:
@@ -101,7 +104,9 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   padding-bottom: calc(var(--hills-h) + env(safe-area-inset-bottom));
   text-align: center;
 }
-.doodle { width: clamp(84px, 16vh, 136px); height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .35)); }
+.start-screen > * { flex: none; }
+/* the little drawing is the one thing allowed to shrink when the screen is short */
+.doodle { flex: 0 1 auto; min-height: 0; height: clamp(84px, 16vh, 136px); width: auto; aspect-ratio: 1; max-width: 100%; display: block; margin: 0 auto; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .35)); }
 .title { margin: 0; line-height: 1; font-weight: 900; letter-spacing: .01em; transform: rotate(-3deg); }
 .title span { display: block; font-size: clamp(38px, 12.5vw, 62px); text-shadow: 0 3px 0 rgba(0, 0, 0, .28), 0 10px 22px rgba(0, 0, 0, .35); }
 .title .t-en { color: var(--gold); }
@@ -177,6 +182,10 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .tbtn span span { display: block; }
 .tbtn svg { flex: none; width: 20px; height: 20px; display: block; }
 .tbtn:active { background: rgba(14, 74, 52, .22); }
+.tbtn .sure { display: none; }
+.tbtn.ask { background: var(--berry); border-color: var(--berry); color: #fff; }
+.tbtn.ask .lbl:not(.sure) { display: none; }
+.tbtn.ask .sure { display: block; }
 .tbtn.right { text-align: right; }
 
 .stage {
@@ -262,6 +271,7 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
 /* ---------- small and sideways screens ---------- */
 @media (max-height: 640px) {
+  .doodle { display: none; }
   .how { gap: 7px; padding: 10px 14px; }
   .how li { font-size: 14px; }
 }
@@ -359,7 +369,8 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   <footer class="bar bottom">
     <button id="newBtn" class="tbtn" type="button">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3"/><path d="M20 4v7h-7"/></svg>
-      <span><span lang="en">New game</span><span lang="ru">Новая игра</span></span>
+      <span class="lbl"><span lang="en">New game</span><span lang="ru">Новая игра</span></span>
+      <span class="lbl sure"><span lang="en">Tap again</span><span lang="ru">Жми ещё раз</span></span>
     </button>
     <button id="skipBtn" class="tbtn right" type="button">
       <span><span lang="en">Skip</span><span lang="ru">Пропустить</span></span>
@@ -732,6 +743,7 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   }
   function guessed() {
     if (!state.playing || busy(620)) return;
+    calmNew();
     step('g');
     var milestone = state.score % 10 === 0 ? state.score : 0;
     Sound.play(milestone ? 'jingle' : 'chime');
@@ -743,6 +755,7 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   }
   function skip() {
     if (!state.playing || busy(260)) return;
+    calmNew();
     step('s');
     Sound.play('skip');
     showScore(false);
@@ -751,15 +764,26 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   }
   function undo() {
     if (!state.playing || busy(260)) return;
+    calmNew();
     if (!stepBack()) { busyUntil = 0; return; }
     Sound.play('undo');
     showScore(false);
     showWord(true);
     Awake.poke();
   }
+  // New game asks for a second tap (the button turns red) instead of a pop-up box,
+  // because pop-up boxes do not always show when the game runs from the Home Screen
+  var newBtn = $('newBtn'), askTimer = 0;
+  function calmNew() { clearTimeout(askTimer); newBtn.classList.remove('ask'); }
   function newGame() {
     if (!state.playing) return;
-    if (!window.confirm('Start a new game? The score goes back to 0.\n\nНачать новую игру? Счёт обнулится.')) return;
+    if (!newBtn.classList.contains('ask')) {
+      newBtn.classList.add('ask');
+      clearTimeout(askTimer);
+      askTimer = setTimeout(calmNew, 3500);
+      return;
+    }
+    calmNew();
     state.score = 0;
     state.hist = [];
     step(null);
@@ -885,7 +909,7 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   stage.addEventListener('click', guessed);
   $('skipBtn').addEventListener('click', skip);
   undoBtn.addEventListener('click', undo);
-  $('newBtn').addEventListener('click', newGame);
+  newBtn.addEventListener('click', newGame);
   soundBtn.addEventListener('click', toggleSound);
   window.addEventListener('resize', onResize);
   window.addEventListener('orientationchange', function () { setTimeout(onResize, 250); });
@@ -897,8 +921,8 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
     else { Sound.close(); Awake.release(); if (state) save(); }
   });
   window.addEventListener('pagehide', function () { Sound.close(); if (state) save(); });
-  // no page scrolling, bouncing or pinch-zooming: this is a one-screen game
-  document.addEventListener('touchmove', function (e) { e.preventDefault(); }, { passive: false });
+  // One-screen game: scrolling, bouncing and zooming are switched off in the CSS (touch-action: none).
+  // Deliberately no touchmove.preventDefault here: on iPhones it can swallow a tap whose finger moved a hair.
   document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
   document.addEventListener('dblclick', function (e) { e.preventDefault(); });
   document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
