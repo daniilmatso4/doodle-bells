@@ -1,0 +1,500 @@
+F | Santa Claus | Дед Мороз | 5 | 1-christmas.txt
+F | Christmas tree | ёлка | 5 | 1-christmas.txt
+F | gift | подарок | 5 | 1-christmas.txt
+F | star | звезда | 5 | 1-christmas.txt
+F | candle | свеча | 5 | 1-christmas.txt
+F | bell | колокольчик | 5 | 1-christmas.txt
+F | balloon | воздушный шарик | 5 | 1-christmas.txt
+F | angel | ангел | 5 | 1-christmas.txt
+F | Santa hat | шапка Деда Мороза | 5 | 1-christmas.txt
+F | Christmas ornament | ёлочная игрушка | 5 | 1-christmas.txt
+F | bow | бант | 5 | 1-christmas.txt
+F | reindeer | северный олень | 4 | 1-christmas.txt
+F | gingerbread man | пряничный человечек | 4 | 1-christmas.txt
+F | pinecone | шишка | 4 | 1-christmas.txt
+F | fireworks | салют | 4 | 1-christmas.txt
+F | party hat | праздничный колпак | 4 | 1-christmas.txt
+F | firewood | дрова | 4 | 1-christmas.txt
+F | sleigh | сани | 4 | 1-christmas.txt
+F | sack of gifts | мешок с подарками | 4 | 1-christmas.txt
+F | fireplace | камин | 4 | 1-christmas.txt
+F | chimney | дымоход | 4 | 1-christmas.txt
+F | candy cane | карамельная трость | 4 | 1-christmas.txt
+F | Christmas lights | гирлянда | 4 | 1-christmas.txt
+F | Christmas stocking | рождественский носок | 4 | 1-christmas.txt
+F | Christmas wreath | рождественский венок | 4 | 1-christmas.txt
+F | elf | эльф | 4 | 1-christmas.txt
+F | church | церковь | 4 | 1-christmas.txt
+F | halo | нимб | 4 | 1-christmas.txt
+F | antlers | оленьи рога | 4 | 1-christmas.txt
+F | milk and cookies | молоко с печеньем | 4 | 1-christmas.txt
+F | sparkler | бенгальский огонь | 4 | 1-christmas.txt
+F | champagne | шампанское | 4 | 1-christmas.txt
+F | masquerade mask | карнавальная маска | 4 | 1-christmas.txt
+F | disco ball | диско-шар | 4 | 1-christmas.txt
+F | fir branch | еловая ветка | 4 | 1-christmas.txt
+F | snow globe | снежный шар | 3 | 1-christmas.txt
+F | letter to Santa | письмо Деду Морозу | 3 | 1-christmas.txt
+F | confetti | конфетти | 3 | 1-christmas.txt
+F | party popper | хлопушка | 3 | 1-christmas.txt
+F | Christmas card | рождественская открытка | 3 | 1-christmas.txt
+F | midnight | полночь | 3 | 1-christmas.txt
+F | gingerbread house | пряничный домик | 3 | 1-christmas.txt
+F | tinsel | мишура | 3 | 1-christmas.txt
+F | nutcracker | щелкунчик | 3 | 1-christmas.txt
+F | North Pole | Северный полюс | 3 | 1-christmas.txt
+F | shepherd | пастух | 3 | 1-christmas.txt
+F | choir | хор | 3 | 1-christmas.txt
+F | ribbon | лента | 3 | 1-christmas.txt
+F | clock tower | башня с часами | 3 | 1-christmas.txt
+F | wine glass | бокал | 4 | 1-christmas.txt
+F | snowman | снеговик | 5 | 2-winter.txt
+F | snowflake | снежинка | 5 | 2-winter.txt
+F | mittens | варежки | 5 | 2-winter.txt
+F | sled | санки | 5 | 2-winter.txt
+F | penguin | пингвин | 5 | 2-winter.txt
+F | cake | торт | 5 | 2-winter.txt
+F | teddy bear | плюшевый мишка | 5 | 2-winter.txt
+F | scarf | шарф | 5 | 2-winter.txt
+F | skis | лыжи | 5 | 2-winter.txt
+F | ice skates | коньки | 5 | 2-winter.txt
+F | candy | конфета | 5 | 2-winter.txt
+F | cookie | печенье | 5 | 2-winter.txt
+F | icicle | сосулька | 5 | 2-winter.txt
+F | doll | кукла | 5 | 2-winter.txt
+F | snowball | снежок | 4 | 2-winter.txt
+F | polar bear | белый медведь | 4 | 2-winter.txt
+F | igloo | иглу | 4 | 2-winter.txt
+F | pom-pom hat | шапка с помпоном | 4 | 2-winter.txt
+F | sweater | свитер | 4 | 2-winter.txt
+F | fur coat | шуба | 4 | 2-winter.txt
+F | slippers | тапочки | 4 | 2-winter.txt
+F | hot chocolate | какао | 4 | 2-winter.txt
+F | tangerine | мандарин | 4 | 2-winter.txt
+F | pie | пирог | 4 | 2-winter.txt
+F | chocolate bar | шоколадка | 4 | 2-winter.txt
+F | seal | тюлень | 4 | 2-winter.txt
+F | walrus | морж | 4 | 2-winter.txt
+F | moose | лось | 4 | 2-winter.txt
+F | hockey stick | клюшка | 4 | 2-winter.txt
+F | snowboard | сноуборд | 4 | 2-winter.txt
+F | iceberg | айсберг | 4 | 2-winter.txt
+F | rocking horse | лошадка-качалка | 4 | 2-winter.txt
+F | toy soldier | солдатик | 4 | 2-winter.txt
+F | building blocks | кубики | 4 | 2-winter.txt
+F | spinning top | юла | 4 | 2-winter.txt
+F | nesting doll | матрёшка | 4 | 2-winter.txt
+F | rocking chair | кресло-качалка | 4 | 2-winter.txt
+F | blanket | одеяло | 3 | 2-winter.txt
+F | puck | шайба | 3 | 2-winter.txt
+F | snowdrift | сугроб | 3 | 2-winter.txt
+F | snowball fight | игра в снежки | 3 | 2-winter.txt
+F | snow angel | снежный ангел | 3 | 2-winter.txt
+F | ice rink | каток | 3 | 2-winter.txt
+F | ski lift | подъёмник | 3 | 2-winter.txt
+F | snow fort | снежная крепость | 3 | 2-winter.txt
+F | snowmobile | снегоход | 3 | 2-winter.txt
+F | dog sled | собачья упряжка | 3 | 2-winter.txt
+F | ice fishing | зимняя рыбалка | 3 | 2-winter.txt
+F | blizzard | метель | 3 | 2-winter.txt
+F | northern lights | северное сияние | 3 | 2-winter.txt
+F | earmuffs | меховые наушники | 3 | 2-winter.txt
+F | boots | сапоги | 4 | 2-winter.txt
+F | puffer jacket | пуховик | 3 | 2-winter.txt
+F | figure skater | фигуристка | 3 | 2-winter.txt
+F | avalanche | лавина | 3 | 2-winter.txt
+F | pajamas | пижама | 3 | 2-winter.txt
+F | roast turkey | жареная индейка | 3 | 2-winter.txt
+F | box of chocolates | коробка конфет | 3 | 2-winter.txt
+F | music box | музыкальная шкатулка | 3 | 2-winter.txt
+F | dollhouse | кукольный домик | 3 | 2-winter.txt
+F | snowfall | снегопад | 4 | 2-winter.txt
+F | yeti | йети | 3 | 2-winter.txt
+F | icebreaker | ледокол | 3 | 2-winter.txt
+B | sun | солнце | 5 | 3-animals-nature.txt
+B | cat | кошка | 5 | 3-animals-nature.txt
+B | dog | собака | 5 | 3-animals-nature.txt
+B | fish | рыба | 5 | 3-animals-nature.txt
+B | flower | цветок | 5 | 3-animals-nature.txt
+B | tree | дерево | 5 | 3-animals-nature.txt
+B | cloud | облако | 5 | 3-animals-nature.txt
+B | rain | дождь | 5 | 3-animals-nature.txt
+B | rainbow | радуга | 5 | 3-animals-nature.txt
+B | moon | луна | 5 | 3-animals-nature.txt
+B | snake | змея | 5 | 3-animals-nature.txt
+B | snail | улитка | 5 | 3-animals-nature.txt
+B | butterfly | бабочка | 5 | 3-animals-nature.txt
+B | spider | паук | 5 | 3-animals-nature.txt
+B | mushroom | гриб | 5 | 3-animals-nature.txt
+B | turtle | черепаха | 5 | 3-animals-nature.txt
+B | elephant | слон | 5 | 3-animals-nature.txt
+B | giraffe | жираф | 5 | 3-animals-nature.txt
+B | pig | свинья | 5 | 3-animals-nature.txt
+B | duck | утка | 5 | 3-animals-nature.txt
+B | rabbit | кролик | 5 | 3-animals-nature.txt
+B | mouse | мышь | 5 | 3-animals-nature.txt
+B | frog | лягушка | 5 | 3-animals-nature.txt
+B | bee | пчела | 5 | 3-animals-nature.txt
+B | ladybug | божья коровка | 5 | 3-animals-nature.txt
+B | caterpillar | гусеница | 5 | 3-animals-nature.txt
+B | bird | птица | 5 | 3-animals-nature.txt
+B | shark | акула | 5 | 3-animals-nature.txt
+B | whale | кит | 5 | 3-animals-nature.txt
+B | octopus | осьминог | 5 | 3-animals-nature.txt
+B | jellyfish | медуза | 5 | 3-animals-nature.txt
+B | crab | краб | 5 | 3-animals-nature.txt
+B | starfish | морская звезда | 4 | 3-animals-nature.txt
+B | owl | сова | 5 | 3-animals-nature.txt
+B | hedgehog | ёжик | 4 | 3-animals-nature.txt
+B | cactus | кактус | 5 | 3-animals-nature.txt
+B | palm tree | пальма | 5 | 3-animals-nature.txt
+B | volcano | вулкан | 5 | 3-animals-nature.txt
+B | mountain | гора | 5 | 3-animals-nature.txt
+B | lightning | молния | 5 | 3-animals-nature.txt
+B | island | остров | 5 | 3-animals-nature.txt
+B | leaf | лист | 5 | 3-animals-nature.txt
+B | spider web | паутина | 5 | 3-animals-nature.txt
+B | nest | гнездо | 4 | 3-animals-nature.txt
+B | seashell | ракушка | 4 | 3-animals-nature.txt
+B | worm | червяк | 4 | 3-animals-nature.txt
+B | birdhouse | скворечник | 4 | 3-animals-nature.txt
+B | horseshoe | подкова | 4 | 3-animals-nature.txt
+B | bone | кость | 5 | 3-animals-nature.txt
+B | wave | волна | 4 | 3-animals-nature.txt
+B | cow | корова | 4 | 3-animals-nature.txt
+B | horse | лошадь | 4 | 3-animals-nature.txt
+B | sheep | овца | 4 | 3-animals-nature.txt
+B | goat | коза | 4 | 3-animals-nature.txt
+B | rooster | петух | 4 | 3-animals-nature.txt
+B | chick | цыплёнок | 4 | 3-animals-nature.txt
+B | lion | лев | 4 | 3-animals-nature.txt
+B | tiger | тигр | 4 | 3-animals-nature.txt
+B | zebra | зебра | 4 | 3-animals-nature.txt
+B | monkey | обезьяна | 4 | 3-animals-nature.txt
+B | crocodile | крокодил | 4 | 3-animals-nature.txt
+B | kangaroo | кенгуру | 4 | 3-animals-nature.txt
+B | camel | верблюд | 4 | 3-animals-nature.txt
+B | panda | панда | 4 | 3-animals-nature.txt
+B | bear | медведь | 4 | 3-animals-nature.txt
+B | fox | лиса | 4 | 3-animals-nature.txt
+B | squirrel | белка | 4 | 3-animals-nature.txt
+B | bat | летучая мышь | 4 | 3-animals-nature.txt
+B | dolphin | дельфин | 4 | 3-animals-nature.txt
+B | parrot | попугай | 4 | 3-animals-nature.txt
+B | flamingo | фламинго | 4 | 3-animals-nature.txt
+B | peacock | павлин | 4 | 3-animals-nature.txt
+B | swan | лебедь | 4 | 3-animals-nature.txt
+B | ostrich | страус | 4 | 3-animals-nature.txt
+B | dinosaur | динозавр | 4 | 3-animals-nature.txt
+B | mammoth | мамонт | 3 | 3-animals-nature.txt
+B | ant | муравей | 4 | 3-animals-nature.txt
+B | dragonfly | стрекоза | 4 | 3-animals-nature.txt
+B | fly | муха | 3 | 3-animals-nature.txt
+B | beetle | жук | 3 | 3-animals-nature.txt
+B | hamster | хомяк | 3 | 3-animals-nature.txt
+B | rhino | носорог | 4 | 3-animals-nature.txt
+B | sunflower | подсолнух | 4 | 3-animals-nature.txt
+B | tulip | тюльпан | 4 | 3-animals-nature.txt
+B | rose | роза | 4 | 3-animals-nature.txt
+B | dandelion | одуванчик | 4 | 3-animals-nature.txt
+B | clover | клевер | 3 | 3-animals-nature.txt
+B | acorn | жёлудь | 4 | 3-animals-nature.txt
+B | planet | планета | 4 | 3-animals-nature.txt
+B | tornado | торнадо | 4 | 3-animals-nature.txt
+B | waterfall | водопад | 4 | 3-animals-nature.txt
+B | river | река | 4 | 3-animals-nature.txt
+B | forest | лес | 4 | 3-animals-nature.txt
+B | tree stump | пень | 4 | 3-animals-nature.txt
+B | water drop | капля | 4 | 3-animals-nature.txt
+B | feather | перо | 4 | 3-animals-nature.txt
+B | doghouse | собачья будка | 4 | 3-animals-nature.txt
+B | beehive | улей | 4 | 3-animals-nature.txt
+B | bouquet | букет | 4 | 3-animals-nature.txt
+B | apple | яблоко | 5 | 4-food-home.txt
+B | banana | банан | 5 | 4-food-home.txt
+B | carrot | морковка | 5 | 4-food-home.txt
+B | pizza | пицца | 5 | 4-food-home.txt
+B | egg | яйцо | 5 | 4-food-home.txt
+B | cheese | сыр | 5 | 4-food-home.txt
+B | watermelon | арбуз | 5 | 4-food-home.txt
+B | pear | груша | 5 | 4-food-home.txt
+B | fork | вилка | 5 | 4-food-home.txt
+B | spoon | ложка | 5 | 4-food-home.txt
+B | knife | нож | 5 | 4-food-home.txt
+B | bottle | бутылка | 5 | 4-food-home.txt
+B | bed | кровать | 5 | 4-food-home.txt
+B | chair | стул | 5 | 4-food-home.txt
+B | table | стол | 5 | 4-food-home.txt
+B | door | дверь | 5 | 4-food-home.txt
+B | window | окно | 5 | 4-food-home.txt
+B | key | ключ | 5 | 4-food-home.txt
+B | umbrella | зонт | 5 | 4-food-home.txt
+B | hammer | молоток | 5 | 4-food-home.txt
+B | ladder | лестница | 5 | 4-food-home.txt
+B | bucket | ведро | 5 | 4-food-home.txt
+B | scissors | ножницы | 5 | 4-food-home.txt
+B | light bulb | лампочка | 5 | 4-food-home.txt
+B | pencil | карандаш | 5 | 4-food-home.txt
+B | book | книга | 5 | 4-food-home.txt
+B | phone | телефон | 5 | 4-food-home.txt
+B | TV | телевизор | 5 | 4-food-home.txt
+B | T-shirt | футболка | 5 | 4-food-home.txt
+B | dress | платье | 5 | 4-food-home.txt
+B | pants | штаны | 5 | 4-food-home.txt
+B | socks | носки | 5 | 4-food-home.txt
+B | glasses | очки | 5 | 4-food-home.txt
+B | tie | галстук | 5 | 4-food-home.txt
+B | ring | кольцо | 5 | 4-food-home.txt
+B | envelope | конверт | 5 | 4-food-home.txt
+B | box | коробка | 4 | 4-food-home.txt
+B | magnet | магнит | 4 | 4-food-home.txt
+B | button | пуговица | 4 | 4-food-home.txt
+B | paper airplane | бумажный самолётик | 4 | 4-food-home.txt
+B | strawberry | клубника | 4 | 4-food-home.txt
+B | grapes | виноград | 4 | 4-food-home.txt
+B | cherry | вишня | 4 | 4-food-home.txt
+B | lemon | лимон | 4 | 4-food-home.txt
+B | pineapple | ананас | 4 | 4-food-home.txt
+B | corn | кукуруза | 4 | 4-food-home.txt
+B | tomato | помидор | 4 | 4-food-home.txt
+B | pumpkin | тыква | 4 | 4-food-home.txt
+B | cucumber | огурец | 4 | 4-food-home.txt
+B | hamburger | гамбургер | 4 | 4-food-home.txt
+B | hot dog | хот-дог | 4 | 4-food-home.txt
+B | sandwich | бутерброд | 4 | 4-food-home.txt
+B | sausage | сосиска | 4 | 4-food-home.txt
+B | soup | суп | 4 | 4-food-home.txt
+B | bread | хлеб | 4 | 4-food-home.txt
+B | fried egg | яичница | 4 | 4-food-home.txt
+B | French fries | картошка фри | 4 | 4-food-home.txt
+B | chicken leg | куриная ножка | 4 | 4-food-home.txt
+B | spaghetti | спагетти | 4 | 4-food-home.txt
+B | popcorn | попкорн | 4 | 4-food-home.txt
+B | plate | тарелка | 4 | 4-food-home.txt
+B | frying pan | сковородка | 4 | 4-food-home.txt
+B | pot | кастрюля | 4 | 4-food-home.txt
+B | teapot | чайник | 4 | 4-food-home.txt
+B | fridge | холодильник | 4 | 4-food-home.txt
+B | lamp | лампа | 4 | 4-food-home.txt
+B | alarm clock | будильник | 4 | 4-food-home.txt
+B | hourglass | песочные часы | 4 | 4-food-home.txt
+B | mirror | зеркало | 4 | 4-food-home.txt
+B | vase | ваза | 4 | 4-food-home.txt
+B | bathtub | ванна | 4 | 4-food-home.txt
+B | shower | душ | 4 | 4-food-home.txt
+B | toilet | унитаз | 4 | 4-food-home.txt
+B | toilet paper | туалетная бумага | 4 | 4-food-home.txt
+B | toothbrush | зубная щётка | 4 | 4-food-home.txt
+B | pillow | подушка | 4 | 4-food-home.txt
+B | sofa | диван | 4 | 4-food-home.txt
+B | comb | расчёска | 4 | 4-food-home.txt
+B | hair dryer | фен | 4 | 4-food-home.txt
+B | iron | утюг | 4 | 4-food-home.txt
+B | electric fan | вентилятор | 4 | 4-food-home.txt
+B | hanger | вешалка | 4 | 4-food-home.txt
+B | mailbox | почтовый ящик | 4 | 4-food-home.txt
+B | suitcase | чемодан | 4 | 4-food-home.txt
+B | battery | батарейка | 4 | 4-food-home.txt
+B | piggy bank | копилка | 4 | 4-food-home.txt
+B | saw | пила | 4 | 4-food-home.txt
+B | shovel | лопата | 4 | 4-food-home.txt
+B | broom | метла | 4 | 4-food-home.txt
+B | flashlight | фонарик | 4 | 4-food-home.txt
+B | axe | топор | 4 | 4-food-home.txt
+B | nail | гвоздь | 4 | 4-food-home.txt
+B | rake | грабли | 4 | 4-food-home.txt
+B | watering can | лейка | 4 | 4-food-home.txt
+B | paintbrush | кисточка | 4 | 4-food-home.txt
+B | magnifying glass | лупа | 4 | 4-food-home.txt
+B | backpack | рюкзак | 4 | 4-food-home.txt
+B | ruler | линейка | 4 | 4-food-home.txt
+B | paper clip | скрепка | 4 | 4-food-home.txt
+B | globe | глобус | 4 | 4-food-home.txt
+B | laptop | ноутбук | 4 | 4-food-home.txt
+B | camera | фотоаппарат | 4 | 4-food-home.txt
+B | headphones | наушники | 4 | 4-food-home.txt
+B | house | дом | 5 | 5-world.txt
+B | car | машина | 5 | 5-world.txt
+B | heart | сердце | 5 | 5-world.txt
+B | eye | глаз | 5 | 5-world.txt
+B | crown | корона | 5 | 5-world.txt
+B | airplane | самолёт | 5 | 5-world.txt
+B | rocket | ракета | 5 | 5-world.txt
+B | train | поезд | 5 | 5-world.txt
+B | bus | автобус | 5 | 5-world.txt
+B | ship | корабль | 5 | 5-world.txt
+B | bicycle | велосипед | 5 | 5-world.txt
+B | guitar | гитара | 5 | 5-world.txt
+B | drum | барабан | 5 | 5-world.txt
+B | soccer ball | футбольный мяч | 5 | 5-world.txt
+B | ghost | привидение | 5 | 5-world.txt
+B | princess | принцесса | 5 | 5-world.txt
+B | pirate | пират | 5 | 5-world.txt
+B | king | король | 5 | 5-world.txt
+B | flag | флаг | 5 | 5-world.txt
+B | hand | рука | 5 | 5-world.txt
+B | nose | нос | 5 | 5-world.txt
+B | ear | ухо | 5 | 5-world.txt
+B | tooth | зуб | 5 | 5-world.txt
+B | lips | губы | 5 | 5-world.txt
+B | mustache | усы | 5 | 5-world.txt
+B | traffic light | светофор | 5 | 5-world.txt
+B | fence | забор | 5 | 5-world.txt
+B | bridge | мост | 5 | 5-world.txt
+B | pyramid | пирамида | 5 | 5-world.txt
+B | tent | палатка | 5 | 5-world.txt
+B | sword | меч | 5 | 5-world.txt
+B | medal | медаль | 5 | 5-world.txt
+B | fishing rod | удочка | 5 | 5-world.txt
+B | music note | нота | 5 | 5-world.txt
+B | anchor | якорь | 5 | 5-world.txt
+B | wheel | колесо | 5 | 5-world.txt
+B | tic-tac-toe | крестики-нолики | 5 | 5-world.txt
+B | magic wand | волшебная палочка | 5 | 5-world.txt
+B | sailboat | парусник | 5 | 5-world.txt
+B | smile | улыбка | 4 | 5-world.txt
+B | helicopter | вертолёт | 4 | 5-world.txt
+B | truck | грузовик | 4 | 5-world.txt
+B | submarine | подводная лодка | 4 | 5-world.txt
+B | flying saucer | летающая тарелка | 4 | 5-world.txt
+B | alien | инопланетянин | 4 | 5-world.txt
+B | hot-air balloon | воздушный шар | 4 | 5-world.txt
+B | parachute | парашют | 4 | 5-world.txt
+B | fire truck | пожарная машина | 4 | 5-world.txt
+B | ambulance | скорая помощь | 4 | 5-world.txt
+B | police car | полицейская машина | 4 | 5-world.txt
+B | tractor | трактор | 4 | 5-world.txt
+B | motorcycle | мотоцикл | 4 | 5-world.txt
+B | skateboard | скейтборд | 4 | 5-world.txt
+B | lighthouse | маяк | 4 | 5-world.txt
+B | windmill | мельница | 4 | 5-world.txt
+B | skyscraper | небоскрёб | 4 | 5-world.txt
+B | tower | башня | 4 | 5-world.txt
+B | sandcastle | песочный замок | 4 | 5-world.txt
+B | well | колодец | 4 | 5-world.txt
+B | swing | качели | 4 | 5-world.txt
+B | Ferris wheel | колесо обозрения | 4 | 5-world.txt
+B | fountain | фонтан | 4 | 5-world.txt
+B | bench | скамейка | 4 | 5-world.txt
+B | Eiffel Tower | Эйфелева башня | 4 | 5-world.txt
+B | road | дорога | 4 | 5-world.txt
+B | railroad tracks | рельсы | 4 | 5-world.txt
+B | baby | малыш | 4 | 5-world.txt
+B | queen | королева | 4 | 5-world.txt
+B | wizard | волшебник | 4 | 5-world.txt
+B | witch | ведьма | 4 | 5-world.txt
+B | fairy | фея | 4 | 5-world.txt
+B | mermaid | русалка | 4 | 5-world.txt
+B | dragon | дракон | 4 | 5-world.txt
+B | unicorn | единорог | 4 | 5-world.txt
+B | clown | клоун | 4 | 5-world.txt
+B | scarecrow | пугало | 4 | 5-world.txt
+B | skeleton | скелет | 4 | 5-world.txt
+B | treasure chest | сундук с сокровищами | 4 | 5-world.txt
+B | shield | щит | 4 | 5-world.txt
+B | bow and arrow | лук и стрелы | 4 | 5-world.txt
+B | trophy | кубок | 4 | 5-world.txt
+B | tennis racket | теннисная ракетка | 4 | 5-world.txt
+B | basketball hoop | баскетбольное кольцо | 4 | 5-world.txt
+B | boxing gloves | боксёрские перчатки | 4 | 5-world.txt
+B | dumbbell | гантель | 4 | 5-world.txt
+B | dice | игральные кубики | 4 | 5-world.txt
+B | playing cards | игральные карты | 4 | 5-world.txt
+B | dominoes | домино | 4 | 5-world.txt
+B | bowling pins | кегли | 4 | 5-world.txt
+B | jump rope | скакалка | 4 | 5-world.txt
+B | piano | пианино | 4 | 5-world.txt
+B | beard | борода | 4 | 5-world.txt
+B | leg | нога | 4 | 5-world.txt
+B | target | мишень | 4 | 5-world.txt
+B | astronaut | космонавт | 3 | 5-world.txt
+B | ice cream | мороженое | 5 | 6-extra.txt
+B | donut | пончик | 5 | 6-extra.txt
+B | lollipop | леденец на палочке | 5 | 6-extra.txt
+B | robot | робот | 5 | 6-extra.txt
+B | kite | воздушный змей | 5 | 6-extra.txt
+B | matches | спички | 4 | 6-extra.txt
+B | wings | крылья | 4 | 6-extra.txt
+B | lantern | фонарь | 4 | 6-extra.txt
+B | kiss | поцелуй | 4 | 6-extra.txt
+B | hug | объятия | 4 | 6-extra.txt
+B | top hat | цилиндр | 4 | 6-extra.txt
+B | shooting star | падающая звезда | 4 | 6-extra.txt
+B | footprints | следы | 4 | 6-extra.txt
+B | honey | мёд | 4 | 6-extra.txt
+B | pancakes | блины | 4 | 6-extra.txt
+B | cupcake | кекс | 4 | 6-extra.txt
+B | cotton candy | сахарная вата | 4 | 6-extra.txt
+B | waffle | вафля | 4 | 6-extra.txt
+B | croissant | круассан | 4 | 6-extra.txt
+B | pretzel | крендель | 4 | 6-extra.txt
+B | yo-yo | йо-йо | 4 | 6-extra.txt
+B | jigsaw puzzle | пазл | 4 | 6-extra.txt
+B | paper boat | бумажный кораблик | 4 | 6-extra.txt
+B | rubber duck | резиновая уточка | 4 | 6-extra.txt
+B | hula hoop | обруч | 4 | 6-extra.txt
+B | soap bubbles | мыльные пузыри | 4 | 6-extra.txt
+B | baby rattle | погремушка | 4 | 6-extra.txt
+B | thermometer | градусник | 4 | 6-extra.txt
+B | thermos | термос | 4 | 6-extra.txt
+B | ball of yarn | клубок ниток | 4 | 6-extra.txt
+B | tea bag | чайный пакетик | 4 | 6-extra.txt
+B | campfire | костёр | 4 | 6-extra.txt
+B | haystack | стог сена | 3 | 6-extra.txt
+B | calendar | календарь | 3 | 6-extra.txt
+B | dancing couple | танцующая пара | 3 | 6-extra.txt
+B | shopping bags | пакеты с покупками | 3 | 6-extra.txt
+B | ice cube | кубик льда | 3 | 6-extra.txt
+B | bathrobe | халат | 3 | 6-extra.txt
+B | walnut | грецкий орех | 3 | 6-extra.txt
+B | jam | варенье | 3 | 6-extra.txt
+B | cinnamon roll | булочка с корицей | 3 | 6-extra.txt
+B | pinwheel | вертушка | 3 | 6-extra.txt
+B | marionette | марионетка | 3 | 6-extra.txt
+B | whistle | свисток | 3 | 6-extra.txt
+B | coloring book | раскраска | 3 | 6-extra.txt
+B | perfume | духи | 3 | 6-extra.txt
+B | knitting needles | спицы | 3 | 6-extra.txt
+B | sleeping bag | спальный мешок | 3 | 6-extra.txt
+B | peanut | арахис | 3 | 6-extra.txt
+B | castle | замок | 5 | 6-extra.txt
+B | cup | чашка | 5 | 6-extra.txt
+B | boat | лодка | 5 | 6-extra.txt
+B | trumpet | труба | 4 | 6-extra.txt
+B | money | деньги | 4 | 6-extra.txt
+B | treasure map | карта сокровищ | 4 | 6-extra.txt
+B | telescope | телескоп | 4 | 6-extra.txt
+B | ninja | ниндзя | 4 | 6-extra.txt
+B | family | семья | 4 | 6-extra.txt
+B | brain | мозг | 4 | 6-extra.txt
+B | tongue | язык | 4 | 6-extra.txt
+B | finger | палец | 4 | 6-extra.txt
+B | braid | косичка | 4 | 6-extra.txt
+B | baseball bat | бейсбольная бита | 4 | 6-extra.txt
+B | trampoline | батут | 4 | 6-extra.txt
+B | taxi | такси | 4 | 6-extra.txt
+B | scooter | самокат | 4 | 6-extra.txt
+B | stroller | коляска | 4 | 6-extra.txt
+B | wheelbarrow | тачка | 4 | 6-extra.txt
+B | race car | гоночная машина | 4 | 6-extra.txt
+B | beach | пляж | 4 | 6-extra.txt
+B | maze | лабиринт | 4 | 6-extra.txt
+B | stone | камень | 4 | 6-extra.txt
+B | grass | трава | 4 | 6-extra.txt
+B | apple tree | яблоня | 4 | 6-extra.txt
+B | goose | гусь | 4 | 6-extra.txt
+B | dove | голубь | 4 | 6-extra.txt
+B | seagull | чайка | 4 | 6-extra.txt
+B | shrimp | креветка | 4 | 6-extra.txt
+B | goldfish | золотая рыбка | 4 | 6-extra.txt
+B | dumplings | пельмени | 4 | 6-extra.txt
+B | kebab | шашлык | 4 | 6-extra.txt
+B | sushi | суши | 4 | 6-extra.txt
+B | salad | салат | 4 | 6-extra.txt
+B | avocado | авокадо | 4 | 6-extra.txt
+B | coconut | кокос | 4 | 6-extra.txt
+B | pea pod | стручок гороха | 4 | 6-extra.txt
+B | flute | флейта | 3 | 6-extra.txt
+B | saxophone | саксофон | 3 | 6-extra.txt
+B | xylophone | ксилофон | 3 | 6-extra.txt
+B | balalaika | балалайка | 3 | 6-extra.txt

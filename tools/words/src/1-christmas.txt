@@ -1,0 +1,50 @@
+Santa Claus | Дед Мороз | 5
+Christmas tree | ёлка | 5
+gift | подарок | 5
+star | звезда | 5
+candle | свеча | 5
+bell | колокольчик | 5
+balloon | воздушный шарик | 5
+angel | ангел | 5
+Santa hat | шапка Деда Мороза | 5
+Christmas ornament | ёлочная игрушка | 5
+bow | бант | 5
+reindeer | северный олень | 4
+gingerbread man | пряничный человечек | 4
+pinecone | шишка | 4
+fireworks | салют | 4
+party hat | праздничный колпак | 4
+firewood | дрова | 4
+sleigh | сани | 4
+sack of gifts | мешок с подарками | 4
+fireplace | камин | 4
+chimney | дымоход | 4
+candy cane | карамельная трость | 4
+Christmas lights | гирлянда | 4
+Christmas stocking | рождественский носок | 4
+Christmas wreath | рождественский венок | 4
+elf | эльф | 4
+church | церковь | 4
+halo | нимб | 4
+antlers | оленьи рога | 4
+milk and cookies | молоко с печеньем | 4
+sparkler | бенгальский огонь | 4
+champagne | шампанское | 4
+masquerade mask | карнавальная маска | 4
+disco ball | диско-шар | 4
+fir branch | еловая ветка | 4
+snow globe | снежный шар | 3
+letter to Santa | письмо Деду Морозу | 3
+confetti | конфетти | 3
+party popper | хлопушка | 3
+Christmas card | рождественская открытка | 3
+midnight | полночь | 3
+gingerbread house | пряничный домик | 3
+tinsel | мишура | 3
+nutcracker | щелкунчик | 3
+North Pole | Северный полюс | 3
+shepherd | пастух | 3
+choir | хор | 3
+ribbon | лента | 3
+clock tower | башня с часами | 3
+wine glass | бокал | 4

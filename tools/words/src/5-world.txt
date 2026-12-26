@@ -1,0 +1,122 @@
+house | дом | 5
+car | машина | 5
+heart | сердце | 5
+eye | глаз | 5
+crown | корона | 5
+airplane | самолёт | 5
+rocket | ракета | 5
+train | поезд | 5
+bus | автобус | 5
+ship | корабль | 5
+bicycle | велосипед | 5
+guitar | гитара | 5
+drum | барабан | 5
+soccer ball | футбольный мяч | 5
+ghost | привидение | 5
+princess | принцесса | 5
+pirate | пират | 5
+king | король | 5
+flag | флаг | 5
+hand | рука | 5
+nose | нос | 5
+ear | ухо | 5
+tooth | зуб | 5
+lips | губы | 5
+mustache | усы | 5
+bone | кость | 5
+traffic light | светофор | 5
+fence | забор | 5
+bridge | мост | 5
+pyramid | пирамида | 5
+tent | палатка | 5
+sword | меч | 5
+medal | медаль | 5
+fishing rod | удочка | 5
+music note | нота | 5
+anchor | якорь | 5
+wheel | колесо | 5
+tic-tac-toe | крестики-нолики | 5
+magic wand | волшебная палочка | 5
+sailboat | парусник | 5
+smile | улыбка | 4
+helicopter | вертолёт | 4
+truck | грузовик | 4
+submarine | подводная лодка | 4
+flying saucer | летающая тарелка | 4
+alien | инопланетянин | 4
+hot-air balloon | воздушный шар | 4
+parachute | парашют | 4
+fire truck | пожарная машина | 4
+ambulance | скорая помощь | 4
+police car | полицейская машина | 4
+tractor | трактор | 4
+motorcycle | мотоцикл | 4
+skateboard | скейтборд | 4
+lighthouse | маяк | 4
+windmill | мельница | 4
+skyscraper | небоскрёб | 4
+tower | башня | 4
+sandcastle | песочный замок | 4
+well | колодец | 4
+swing | качели | 4
+Ferris wheel | колесо обозрения | 4
+fountain | фонтан | 4
+mailbox | почтовый ящик | 4
+birdhouse | скворечник | 4
+doghouse | собачья будка | 4
+bench | скамейка | 4
+Eiffel Tower | Эйфелева башня | 4
+road | дорога | 4
+railroad tracks | рельсы | 4
+baby | малыш | 4
+queen | королева | 4
+wizard | волшебник | 4
+witch | ведьма | 4
+fairy | фея | 4
+mermaid | русалка | 4
+dragon | дракон | 4
+unicorn | единорог | 4
+clown | клоун | 4
+scarecrow | пугало | 4
+skeleton | скелет | 4
+treasure chest | сундук с сокровищами | 4
+shield | щит | 4
+bow and arrow | лук и стрелы | 4
+trophy | кубок | 4
+tennis racket | теннисная ракетка | 4
+basketball hoop | баскетбольное кольцо | 4
+boxing gloves | боксёрские перчатки | 4
+dumbbell | гантель | 4
+dice | игральные кубики | 4
+playing cards | игральные карты | 4
+dominoes | домино | 4
+bowling pins | кегли | 4
+jump rope | скакалка | 4
+piano | пианино | 4
+microphone | микрофон | 4
+beard | борода | 4
+leg | нога | 4
+paper airplane | бумажный самолётик | 4
+target | мишень | 4
+astronaut | космонавт | 3
+firefighter | пожарный | 3
+doctor | врач | 3
+chef | повар | 3
+police officer | полицейский | 3
+grandma | бабушка | 3
+grandpa | дедушка | 3
+knight | рыцарь | 3
+cowboy | ковбой | 3
+ballerina | балерина | 3
+gnome | гном | 3
+artist | художник | 3
+superhero | супергерой | 3
+Statue of Liberty | статуя Свободы | 3
+carousel | карусель | 3
+slide | горка | 3
+chess | шахматы | 3
+roller skates | ролики | 3
+soccer goal | футбольные ворота | 3
+violin | скрипка | 3
+harp | арфа | 3
+accordion | аккордеон | 3

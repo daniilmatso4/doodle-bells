@@ -1,0 +1,84 @@
+B | comet | комета | 3 | 3-animals-nature.txt
+B | Earth | Земля | 3 | 3-animals-nature.txt
+B | cave | пещера | 3 | 3-animals-nature.txt
+B | log | бревно | 3 | 3-animals-nature.txt
+B | puddle | лужа | 3 | 3-animals-nature.txt
+B | sunset | закат | 3 | 3-animals-nature.txt
+B | hippo | бегемот | 3 | 3-animals-nature.txt
+B | wolf | волк | 3 | 3-animals-nature.txt
+B | koala | коала | 3 | 3-animals-nature.txt
+B | donkey | осёл | 3 | 3-animals-nature.txt
+B | eagle | орёл | 3 | 3-animals-nature.txt
+B | woodpecker | дятел | 3 | 3-animals-nature.txt
+B | seahorse | морской конёк | 3 | 3-animals-nature.txt
+B | raccoon | енот | 3 | 3-animals-nature.txt
+B | lizard | ящерица | 3 | 3-animals-nature.txt
+B | mosquito | комар | 3 | 3-animals-nature.txt
+B | desert | пустыня | 3 | 3-animals-nature.txt
+B | stork | аист | 3 | 3-animals-nature.txt
+B | scorpion | скорпион | 3 | 3-animals-nature.txt
+B | swordfish | рыба-меч | 3 | 3-animals-nature.txt
+B | beaver | бобр | 3 | 3-animals-nature.txt
+B | anthill | муравейник | 3 | 3-animals-nature.txt
+B | computer mouse | компьютерная мышка | 4 | 4-food-home.txt
+B | microphone | микрофон | 4 | 4-food-home.txt
+B | shorts | шорты | 4 | 4-food-home.txt
+B | skirt | юбка | 4 | 4-food-home.txt
+B | sneakers | кроссовки | 4 | 4-food-home.txt
+B | baseball cap | кепка | 4 | 4-food-home.txt
+B | wristwatch | наручные часы | 4 | 4-food-home.txt
+B | purse | сумочка | 4 | 4-food-home.txt
+B | high heels | туфли на каблуках | 4 | 4-food-home.txt
+B | belt | ремень | 4 | 4-food-home.txt
+B | diamond | бриллиант | 4 | 4-food-home.txt
+B | lipstick | помада | 4 | 4-food-home.txt
+B | pacifier | соска | 4 | 4-food-home.txt
+B | wrench | гаечный ключ | 3 | 4-food-home.txt
+B | screwdriver | отвёртка | 3 | 4-food-home.txt
+B | vacuum cleaner | пылесос | 3 | 4-food-home.txt
+B | washing machine | стиральная машина | 3 | 4-food-home.txt
+B | cuckoo clock | часы с кукушкой | 3 | 4-food-home.txt
+B | juice | сок | 3 | 4-food-home.txt
+B | binoculars | бинокль | 3 | 4-food-home.txt
+B | compass | компас | 3 | 4-food-home.txt
+B | earrings | серёжки | 3 | 4-food-home.txt
+B | firefighter | пожарный | 3 | 5-world.txt
+B | doctor | врач | 3 | 5-world.txt
+B | chef | повар | 3 | 5-world.txt
+B | police officer | полицейский | 3 | 5-world.txt
+B | grandma | бабушка | 3 | 5-world.txt
+B | grandpa | дедушка | 3 | 5-world.txt
+B | knight | рыцарь | 3 | 5-world.txt
+B | cowboy | ковбой | 3 | 5-world.txt
+B | ballerina | балерина | 3 | 5-world.txt
+B | gnome | гном | 3 | 5-world.txt
+B | artist | художник | 3 | 5-world.txt
+B | superhero | супергерой | 3 | 5-world.txt
+B | Statue of Liberty | статуя Свободы | 3 | 5-world.txt
+B | carousel | карусель | 3 | 5-world.txt
+B | slide | горка | 3 | 5-world.txt
+B | chess | шахматы | 3 | 5-world.txt
+B | roller skates | ролики | 3 | 5-world.txt
+B | soccer goal | футбольные ворота | 3 | 5-world.txt
+B | violin | скрипка | 3 | 5-world.txt
+B | harp | арфа | 3 | 5-world.txt
+B | accordion | аккордеон | 3 | 5-world.txt
+B | excavator | экскаватор | 3 | 6-extra.txt
+B | school | школа | 3 | 6-extra.txt
+B | circus | цирк | 3 | 6-extra.txt
+B | lake | озеро | 3 | 6-extra.txt
+B | bush | куст | 3 | 6-extra.txt
+B | pelican | пеликан | 3 | 6-extra.txt
+B | toucan | тукан | 3 | 6-extra.txt
+B | llama | лама | 3 | 6-extra.txt
+B | sloth | ленивец | 3 | 6-extra.txt
+B | gorilla | горилла | 3 | 6-extra.txt
+B | chameleon | хамелеон | 3 | 6-extra.txt
+B | mole | крот | 3 | 6-extra.txt
+B | skunk | скунс | 3 | 6-extra.txt
+B | grasshopper | кузнечик | 3 | 6-extra.txt
+B | firefly | светлячок | 3 | 6-extra.txt
+B | lumberjack | лесоруб | 3 | 6-extra.txt
+B | surfer | сёрфер | 3 | 6-extra.txt
+B | tunnel | туннель | 3 | 6-extra.txt
+B | limousine | лимузин | 3 | 6-extra.txt

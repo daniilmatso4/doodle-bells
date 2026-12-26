@@ -1,0 +1,121 @@
+beard | борода | 5
+light bulb | лампочка | 5
+magic wand | волшебная палочка | 5
+ice cream | мороженое | 5
+donut | пончик | 5
+lollipop | леденец на палочке | 5
+robot | робот | 5
+kite | воздушный змей | 5
+teapot | чайник | 5
+matches | спички | 4
+wings | крылья | 4
+lantern | фонарь | 4
+kiss | поцелуй | 4
+hug | объятия | 4
+top hat | цилиндр | 4
+ballerina | балерина | 4
+mailbox | почтовый ящик | 4
+shooting star | падающая звезда | 4
+hourglass | песочные часы | 4
+footprints | следы | 4
+pillow | подушка | 4
+honey | мёд | 4
+pancakes | блины | 4
+cupcake | кекс | 4
+cotton candy | сахарная вата | 4
+popcorn | попкорн | 4
+waffle | вафля | 4
+croissant | круассан | 4
+pretzel | крендель | 4
+yo-yo | йо-йо | 4
+jigsaw puzzle | пазл | 4
+piggy bank | копилка | 4
+jump rope | скакалка | 4
+paper boat | бумажный кораблик | 4
+paper airplane | бумажный самолётик | 4
+rubber duck | резиновая уточка | 4
+hula hoop | обруч | 4
+soap bubbles | мыльные пузыри | 4
+baby rattle | погремушка | 4
+thermometer | градусник | 4
+thermos | термос | 4
+ball of yarn | клубок ниток | 4
+tea bag | чайный пакетик | 4
+campfire | костёр | 4
+haystack | стог сена | 3
+calendar | календарь | 3
+dancing couple | танцующая пара | 3
+shopping bags | пакеты с покупками | 3
+ice cube | кубик льда | 3
+bathrobe | халат | 3
+walnut | грецкий орех | 3
+jam | варенье | 3
+cinnamon roll | булочка с корицей | 3
+pinwheel | вертушка | 3
+marionette | марионетка | 3
+whistle | свисток | 3
+coloring book | раскраска | 3
+perfume | духи | 3
+knitting needles | спицы | 3
+sleeping bag | спальный мешок | 3
+peanut | арахис | 3
+castle | замок | 5
+cup | чашка | 5
+boat | лодка | 5
+trumpet | труба | 4
+money | деньги | 4
+treasure map | карта сокровищ | 4
+telescope | телескоп | 4
+ninja | ниндзя | 4
+family | семья | 4
+brain | мозг | 4
+tongue | язык | 4
+finger | палец | 4
+braid | косичка | 4
+baseball bat | бейсбольная бита | 4
+trampoline | батут | 4
+taxi | такси | 4
+scooter | самокат | 4
+stroller | коляска | 4
+wheelbarrow | тачка | 4
+race car | гоночная машина | 4
+beach | пляж | 4
+maze | лабиринт | 4
+stone | камень | 4
+grass | трава | 4
+apple tree | яблоня | 4
+goose | гусь | 4
+dove | голубь | 4
+seagull | чайка | 4
+shrimp | креветка | 4
+goldfish | золотая рыбка | 4
+dumplings | пельмени | 4
+kebab | шашлык | 4
+sushi | суши | 4
+salad | салат | 4
+avocado | авокадо | 4
+coconut | кокос | 4
+pea pod | стручок гороха | 4
+flute | флейта | 3
+saxophone | саксофон | 3
+xylophone | ксилофон | 3
+balalaika | балалайка | 3
+excavator | экскаватор | 3
+school | школа | 3
+circus | цирк | 3
+lake | озеро | 3
+bush | куст | 3
+pelican | пеликан | 3
+toucan | тукан | 3
+llama | лама | 3
+sloth | ленивец | 3
+gorilla | горилла | 3
+chameleon | хамелеон | 3
+mole | крот | 3
+skunk | скунс | 3
+grasshopper | кузнечик | 3
+firefly | светлячок | 3
+lumberjack | лесоруб | 3
+surfer | сёрфер | 3
+tunnel | туннель | 3
+limousine | лимузин | 3

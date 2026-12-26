@@ -1,0 +1,63 @@
+snowman | снеговик | 5
+snowflake | снежинка | 5
+mittens | варежки | 5
+sled | санки | 5
+penguin | пингвин | 5
+cake | торт | 5
+teddy bear | плюшевый мишка | 5
+scarf | шарф | 5
+skis | лыжи | 5
+ice skates | коньки | 5
+candy | конфета | 5
+cookie | печенье | 5
+icicle | сосулька | 5
+doll | кукла | 5
+snowball | снежок | 4
+polar bear | белый медведь | 4
+igloo | иглу | 4
+pom-pom hat | шапка с помпоном | 4
+sweater | свитер | 4
+fur coat | шуба | 4
+slippers | тапочки | 4
+hot chocolate | какао | 4
+tangerine | мандарин | 4
+pie | пирог | 4
+chocolate bar | шоколадка | 4
+seal | тюлень | 4
+walrus | морж | 4
+moose | лось | 4
+hockey stick | клюшка | 4
+snowboard | сноуборд | 4
+iceberg | айсберг | 4
+rocking horse | лошадка-качалка | 4
+toy soldier | солдатик | 4
+building blocks | кубики | 4
+spinning top | юла | 4
+nesting doll | матрёшка | 4
+rocking chair | кресло-качалка | 4
+blanket | одеяло | 3
+puck | шайба | 3
+snowdrift | сугроб | 3
+snowball fight | игра в снежки | 3
+snow angel | снежный ангел | 3
+ice rink | каток | 3
+ski lift | подъёмник | 3
+snow fort | снежная крепость | 3
+snowmobile | снегоход | 3
+dog sled | собачья упряжка | 3
+ice fishing | зимняя рыбалка | 3
+blizzard | метель | 3
+northern lights | северное сияние | 3
+earmuffs | меховые наушники | 3
+boots | сапоги | 4
+puffer jacket | пуховик | 3
+figure skater | фигуристка | 3
+avalanche | лавина | 3
+pajamas | пижама | 3
+roast turkey | жареная индейка | 3
+box of chocolates | коробка конфет | 3
+music box | музыкальная шкатулка | 3
+dollhouse | кукольный домик | 3
+snowfall | снегопад | 4
+yeti | йети | 3
+icebreaker | ледокол | 3

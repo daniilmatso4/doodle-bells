@@ -1,0 +1,125 @@
+apple | яблоко | 5
+banana | банан | 5
+carrot | морковка | 5
+pizza | пицца | 5
+egg | яйцо | 5
+cheese | сыр | 5
+watermelon | арбуз | 5
+pear | груша | 5
+fork | вилка | 5
+spoon | ложка | 5
+knife | нож | 5
+bottle | бутылка | 5
+bed | кровать | 5
+chair | стул | 5
+table | стол | 5
+door | дверь | 5
+window | окно | 5
+key | ключ | 5
+umbrella | зонт | 5
+hammer | молоток | 5
+ladder | лестница | 5
+bucket | ведро | 5
+scissors | ножницы | 5
+light bulb | лампочка | 5
+pencil | карандаш | 5
+book | книга | 5
+phone | телефон | 5
+TV | телевизор | 5
+T-shirt | футболка | 5
+dress | платье | 5
+pants | штаны | 5
+socks | носки | 5
+glasses | очки | 5
+tie | галстук | 5
+ring | кольцо | 5
+envelope | конверт | 5
+box | коробка | 4
+magnet | магнит | 4
+button | пуговица | 4
+paper airplane | бумажный самолётик | 4
+strawberry | клубника | 4
+grapes | виноград | 4
+cherry | вишня | 4
+lemon | лимон | 4
+pineapple | ананас | 4
+corn | кукуруза | 4
+tomato | помидор | 4
+pumpkin | тыква | 4
+cucumber | огурец | 4
+hamburger | гамбургер | 4
+hot dog | хот-дог | 4
+sandwich | бутерброд | 4
+sausage | сосиска | 4
+soup | суп | 4
+bread | хлеб | 4
+fried egg | яичница | 4
+French fries | картошка фри | 4
+chicken leg | куриная ножка | 4
+spaghetti | спагетти | 4
+popcorn | попкорн | 4
+plate | тарелка | 4
+frying pan | сковородка | 4
+pot | кастрюля | 4
+teapot | чайник | 4
+fridge | холодильник | 4
+lamp | лампа | 4
+alarm clock | будильник | 4
+hourglass | песочные часы | 4
+mirror | зеркало | 4
+vase | ваза | 4
+bathtub | ванна | 4
+shower | душ | 4
+toilet | унитаз | 4
+toilet paper | туалетная бумага | 4
+toothbrush | зубная щётка | 4
+pillow | подушка | 4
+sofa | диван | 4
+comb | расчёска | 4
+hair dryer | фен | 4
+iron | утюг | 4
+electric fan | вентилятор | 4
+hanger | вешалка | 4
+mailbox | почтовый ящик | 4
+suitcase | чемодан | 4
+battery | батарейка | 4
+piggy bank | копилка | 4
+saw | пила | 4
+shovel | лопата | 4
+broom | метла | 4
+flashlight | фонарик | 4
+axe | топор | 4
+nail | гвоздь | 4
+rake | грабли | 4
+watering can | лейка | 4
+paintbrush | кисточка | 4
+magnifying glass | лупа | 4
+backpack | рюкзак | 4
+ruler | линейка | 4
+paper clip | скрепка | 4
+globe | глобус | 4
+laptop | ноутбук | 4
+camera | фотоаппарат | 4
+headphones | наушники | 4
+computer mouse | компьютерная мышка | 4
+microphone | микрофон | 4
+shorts | шорты | 4
+skirt | юбка | 4
+sneakers | кроссовки | 4
+baseball cap | кепка | 4
+wristwatch | наручные часы | 4
+purse | сумочка | 4
+high heels | туфли на каблуках | 4
+belt | ремень | 4
+diamond | бриллиант | 4
+lipstick | помада | 4
+pacifier | соска | 4
+wrench | гаечный ключ | 3
+screwdriver | отвёртка | 3
+vacuum cleaner | пылесос | 3
+washing machine | стиральная машина | 3
+cuckoo clock | часы с кукушкой | 3
+juice | сок | 3
+binoculars | бинокль | 3
+compass | компас | 3
+earrings | серёжки | 3
